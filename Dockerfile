@@ -19,7 +19,7 @@ COPY . .
 
 # Generate sqlc code
 RUN go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest && \
-    sqlc generate --no-remote
+    sqlc generate
 
 # Build the application
 RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o embapi main.go
