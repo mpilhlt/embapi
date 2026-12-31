@@ -28,7 +28,7 @@ cd embapi
 go get ./...
 
 # Generate sqlc code
-sqlc generate --no-remote
+sqlc generate
 
 # Build application
 go build -o build/embapi main.go
