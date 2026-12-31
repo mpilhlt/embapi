@@ -383,7 +383,7 @@ sql:
 **Regenerate code after query changes:**
 
 ```bash
-sqlc generate --no-remote
+sqlc generate
 ```
 
 ### 5. Authentication (`internal/auth/`)
