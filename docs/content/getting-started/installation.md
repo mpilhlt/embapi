@@ -9,7 +9,7 @@ Install embapi by compiling from source.
 
 ## Prerequisites
 
-- **Go 1.21 or later**
+- **Go 1.27.5 or later**
 - **PostgreSQL 11+** with pgvector extension
 - **sqlc** for code generation
 
@@ -99,14 +99,14 @@ After installation, you need to:
 Install sqlc:
 
 ```bash
-go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
+go install github.com/sqlc-dev/sqlc/cmd/sqlc@v1.32.0
 ```
 
 Make sure `$GOPATH/bin` is in your PATH.
 
 ### Build Errors
 
-Ensure you're using Go 1.21 or later:
+Ensure you're using Go 1.27.5 or later:
 
 ```bash
 go version

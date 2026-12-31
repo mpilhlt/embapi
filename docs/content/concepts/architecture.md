@@ -275,7 +275,7 @@ Performance depends on:
 
 ### Core Technologies
 
-- **Language**: Go 1.21+
+- **Language**: Go 1.27.5+
 - **Web Framework**: Huma 2.x
 - **Database**: PostgreSQL 16+
 - **Vector Extension**: pgvector 0.7.4

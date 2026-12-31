@@ -19,7 +19,7 @@ This section helps you get embapi up and running quickly. Whether you're using D
 Before you begin, ensure you have:
 
 - PostgreSQL 11+ with pgvector extension (or use the provided Docker setup)
-- Go 1.21+ (if compiling from source)
+- Go 1.27.5+ (if compiling from source)
 - Docker and Docker Compose (for containerized deployment)
 
 ## Quick Links
