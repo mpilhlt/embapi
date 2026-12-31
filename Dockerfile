@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.24-alpine3.21@sha256:a57b286438c2b1503d639cb0c8e170b6a72f46de3fad72d0e00fc1c3383ab952 AS builder
+FROM golang:1.27.5-alpine AS builder
 
 # Install build dependencies (with retry logic for network issues)
 RUN apk update && apk add --no-cache git make || \
@@ -18,7 +18,7 @@ RUN go mod download
 COPY . .
 
 # Generate sqlc code
-RUN go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest && \
+RUN go install github.com/sqlc-dev/sqlc/cmd/sqlc@v1.32.0 && \
     sqlc generate
 
 # Build the application

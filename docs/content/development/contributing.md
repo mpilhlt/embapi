@@ -11,7 +11,7 @@ Thank you for your interest in contributing to embapi! This guide will help you 
 
 ### Prerequisites
 
-- **Go 1.21+**: [Download Go](https://go.dev/dl/)
+- **Go 1.27.5+**: [Download Go](https://go.dev/dl/)
 - **PostgreSQL 16+**: With pgvector extension
 - **sqlc**: For generating type-safe database code
 - **Docker/Podman**: For running tests
@@ -519,7 +519,7 @@ What actually happens
 
 ## Environment
 - embapi version: v0.1.0
-- Go version: 1.21.5
+- Go version: 1.27.5
 - PostgreSQL version: 16.1
 - OS: Ubuntu 22.04
 

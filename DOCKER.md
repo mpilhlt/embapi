@@ -485,7 +485,7 @@ These errors typically indicate network restrictions or firewall issues in the b
 
 ```bash
 docker build \
-  --build-arg GO_VERSION=1.24 \
+  --build-arg GO_VERSION=1.27.5 \
   -t embapi:custom .
 ```
 
