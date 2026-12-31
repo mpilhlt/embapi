@@ -29,7 +29,7 @@ jobs:
         
     - name: Generate sqlc code
       run: |
-        sqlc generate --no-remote
+        sqlc generate
       env:
         SERVICE_DB_USER: postgres
         SERVICE_DB_PASSWORD: postgres
