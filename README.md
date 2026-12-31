@@ -183,7 +183,7 @@ curl "http://localhost:8880/v1/similars/alice/my-texts/doc1?threshold=0.7&metada
 ```bash
 # Install dependencies and generate code
 go get ./...
-sqlc generate --no-remote
+sqlc generate
 
 # Build
 go build -o build/embapi main.go
