@@ -22,7 +22,7 @@ cd embapi
 
 # Install dependencies and generate code
 go get ./...
-sqlc generate --no-remote
+sqlc generate
 
 # Build the binary
 go build -o build/embapi main.go
